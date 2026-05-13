@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Modern Dashboard</title>
+        <link rel="stylesheet" href="/src/output.css">
+    </head>
+    <body class="bg-gray-100 text-gray-800">
+        <!-- OVERLAY -->
+        <div id="overlay" class="fixed inset-0 bg-black/40 z-40 hidden md:hidden"></div>
+        <!-- HEADER -->
+        <header class="sticky top-0 z-30 bg-white/80 backdrop-blur-lg border-b border-gray-200">
+            <div class="flex items-center justify-between px-4 py-3">
+                <!-- LEFT -->
+                <div class="flex items-center gap-3">
+                    <button id="menuBtn" class="text-2xl font-bold">☰</button>
+                    <div>
+                        <h1 class="text-2xl font-bold text-indigo-600">Dashboard</h1>
+                        <p class="text-sm text-gray-500">Welcome back 👋</p>
+                    </div>
+                </div>
+                <!-- RIGHT -->
+                <div class="flex items-center gap-4">
+                    <button class="relative bg-gray-100 hover:bg-gray-200 p-2 rounded-full transition">
+                        🔔
+                        <span class="absolute top-0 right-0 w-2 h-2 bg-red-500 rounded-full"></span>
+                    </button>
+                    <img src="https://i.pravatar.cc/100" class="w-10 h-10 rounded-full border-2 border-indigo-500 object-cover">
+                </div>
+            </div>
+        </header>
+
+        <main class="flex">
+
+            <!-- SIDEBAR -->
+            <aside id="sidebar" class="fixed top-0 left-[-100%] z-50 w-70 h-screen bg-white border-r border-gray-200 transition-all duration-300 shadow-xl md:shadow-none">
+                <!-- MOBILE TOP -->
+                <div class="flex items-center justify-between p-4 border-b">
+                    <h2 class="font-bold text-xl text-indigo-600">Menu</h2>
+                    <button id="closeSidebar" class="text-2xl">✕</button>
+                </div>
+                <!-- PROFILE -->
+                <div class="p-5 border-b">
+                    <div class="flex items-center gap-3">
+                        <img src="https://i.pravatar.cc/100" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h3 class="font-semibold">Mohamed Ahshan</h3>
+                            <p class="text-sm text-gray-500">Software Engineer</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- MENU -->
+                <nav class="p-4 space-y-2">
+                    <a href="" class="flex items-center gap-3 bg-indigo-100 text-indigo-600 p-3 rounded-xl font-medium">
+                        🏠 Dashboard
+                    </a>
+                    <a href="" class="flex items-center gap-3 hover:bg-gray-100 p-3 rounded-xl transition">
+                        📊 Analytics
+                    </a>
+                    <a href="" class="flex items-center gap-3 hover:bg-gray-100 p-3 rounded-xl transition">
+                        📁 Projects
+                    </a>
+                    <a href="" class="flex items-center gap-3 hover:bg-gray-100 p-3 rounded-xl transition">
+                        👥 Users
+                    </a>
+                    <a href="" class="flex items-center gap-3 hover:bg-gray-100 p-3 rounded-xl transition">
+                        ⚙️ Settings
+                    </a>
+                </nav>
+            </aside>
+
+            <!-- MAIN -->
+            <main class="flex-1 p-5">
+                <!-- TOP CARDS -->
+                <section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
+                    <!-- CARD -->
+                    <div class="bg-gradient-to-r from-indigo-500 to-indigo-400 text-white p-5 rounded-2xl shadow-lg hover:scale-105 transition">
+                        <p class="text-sm opacity-80">Total Users</p>
+                        <h2 class="text-3xl font-bold mt-2">1,245</h2>
+                        <p class="mt-3 text-sm">+12% this month</p>
+                    </div>
+                    <!-- CARD -->
+                    <div class="bg-gradient-to-r from-green-500 to-green-400 text-white p-5 rounded-2xl shadow-lg hover:scale-105 transition">
+                        <p class="text-sm opacity-80">Revenue</p>
+                        <h2 class="text-3xl font-bold mt-2">$12,430</h2>
+                        <p class="mt-3 text-sm">+8% this month</p>
+                    </div>
+                    <!-- CARD -->
+                    <div class="bg-gradient-to-r from-orange-500 to-yellow-400 text-white p-5 rounded-2xl shadow-lg hover:scale-105 transition">
+                        <p class="text-sm opacity-80">Orders</p>
+                        <h2 class="text-3xl font-bold mt-2">354</h2>
+                        <p class="mt-3 text-sm">+20 new orders</p>
+                    </div>
+                    <!-- CARD -->
+                    <div class="bg-gradient-to-r from-pink-500 to-rose-400 text-white p-5 rounded-2xl shadow-lg hover:scale-105 transition">
+                        <p class="text-sm opacity-80">Feedback</p>
+                        <h2 class="text-3xl font-bold mt-2">87</h2>
+                        <p class="mt-3 text-sm">5 pending reviews</p>
+                    </div>
+                </section>
+                <!-- TABLE -->
+                <section class="mt-8 bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="flex items-center justify-between p-5 border-b">
+                        <h2 class="text-xl font-bold">Recent Orders</h2>
+                        <button class="bg-indigo-500 hover:bg-indigo-600 text-white px-4 py-2 rounded-lg transition">
+                            View All
+                        </button>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full">
+                            <thead class="bg-gray-50">
+                                <tr>
+                                    <th class="text-left p-4">Order ID</th>
+                                    <th class="text-left p-4">Customer</th>
+                                    <th class="text-left p-4">Status</th>
+                                    <th class="text-left p-4">Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-t hover:bg-gray-50 transition">
+                                    <td class="p-4 font-medium">#001</td>
+                                    <td class="p-4">John Doe</td>
+                                    <td class="p-4">
+                                        <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
+                                            Completed
+                                        </span>
+                                    </td>
+                                    <td class="p-4 font-semibold">$120</td>
+                                </tr>
+                                <tr class="border-t hover:bg-gray-50 transition">
+                                    <td class="p-4 font-medium">#002</td>
+                                    <td class="p-4">Jane</td>
+                                    <td class="p-4">
+                                        <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-sm">
+                                            Pending
+                                        </span>
+                                    </td>
+                                    <td class="p-4 font-semibold">$90</td>
+                                </tr>
+                                <tr class="border-t hover:bg-gray-50 transition">
+                                    <td class="p-4 font-medium">#003</td>
+                                    <td class="p-4">Alice Lee</td>
+                                    <td class="p-4">
+                                        <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-sm">
+                                            Processing
+                                        </span>
+                                    </td>
+                                    <td class="p-4 font-semibold">$75</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+            
+        </main>
+        <!-- SCRIPT -->
+        <script>
+      const menuBtn = document.getElementById('menuBtn')
+      const sidebar = document.getElementById('sidebar')
+      const closeSidebar = document.getElementById('closeSidebar')
+      const overlay = document.getElementById('overlay')
+      // OPEN
+      menuBtn.addEventListener('click', () => {
+        sidebar.classList.remove('left-[-100%]')
+        sidebar.classList.add('left-0')
+        overlay.classList.remove('hidden')
+      })
+      // CLOSE FUNCTION
+      function closeMenu() {
+        sidebar.classList.remove('left-0')
+        sidebar.classList.add('left-[-100%]')
+        overlay.classList.add('hidden')
+      }
+      // EVENTS
+      closeSidebar.addEventListener('click', closeMenu)
+      overlay.addEventListener('click', closeMenu)
+        </script>
+    </body>
+</html>
